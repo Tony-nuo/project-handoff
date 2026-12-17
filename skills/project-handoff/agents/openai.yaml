@@ -1,0 +1,4 @@
+interface:
+  display_name: "接着干 · Project Handoff"
+  short_description: "交接项目时记录已验证的进度，换个 AI 后先核对变化再继续工作"
+  default_prompt: "用 $project-handoff 帮我交接这个项目，标出已验证的进度和下一步。"
